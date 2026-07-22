@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "Sorvo",
+    "slug": "sorvo",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "sorvo",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.sorvo.app"
+    },
+    "android": {
+      "package": "com.sorvo.app"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-notifications",
+      "expo-sqlite"
+    ]
+  }
+}
